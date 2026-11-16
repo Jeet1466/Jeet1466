@@ -116,5 +116,5 @@ alt="Jeet Patel" />
 <br />
 
 <div align="center">
-  <sub>✨ Designed with modern aesthetic standards for <b>Jeet Patel</b> ✨</sub>
+  <sub>✨ Designed by <b>Jeet Patel</b> ✨</sub>
 </div>
