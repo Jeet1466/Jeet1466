@@ -34,7 +34,7 @@ alt="Jeet Patel" />
 
   ### 💻 Languages & Web Frameworks
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,js,ts,php,html,css,mysql,react,nextjs,nodejs,laravel,tailwind&perline=6&theme=dark" alt="Languages & Frameworks" />
+    <img src="https://skillicons.dev/icons?i=py,js,ts,php,html,css,mysql,react,nextjs,nodejs,laravel,tailwind&perline=12&theme=dark" alt="Languages & Frameworks" />
   </a>
 
   <br /><br />
